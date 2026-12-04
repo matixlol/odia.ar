@@ -5,6 +5,7 @@
 - Covers are optional; this project can publish posts without a `cover` field.
 - Links should be proper markdown links (no raw URLs in body text).
 - Tone preference: first-person plural POV for ODIA posts (e.g., “ganamos…”, “constatamos…”).
+- ODIA members include Tomás Pomar (president), Tomás Rausch and Sebastián Marchano (sebasjm, who is also part of the NUMIS cooperative). Present them as ODIA, not as guests, and don't single one out in bold.
 
 ## Relevant assets
 - Public PDFs are served from `public/static/documents/`.

@@ -27,7 +27,23 @@ export default defineConfig({
   },
 
   vite: {
-    plugins: [tailwindcss()],
+    plugins: [
+      tailwindcss(),
+      // In dev, /_image fetches the source file from `http://<Host>/@fs/...`.
+      // Behind an orb portal that Host only answers on HTTPS, so point image
+      // requests back at the local dev server.
+      process.env.AMP_ORB && {
+        name: "orb-portal-dev-images",
+        configureServer(server) {
+          server.middlewares.use((req, _res, next) => {
+            if (req.url?.startsWith("/_image")) {
+              req.headers.host = `localhost:${req.socket.localPort}`;
+            }
+            next();
+          });
+        },
+      },
+    ],
     ssr: {
       // ssr instead of rollupOptions
       external: ["@resvg/resvg-js"],

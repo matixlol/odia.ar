@@ -1,0 +1,48 @@
+---
+title: "FOCO 2026: colonialismo digital, dependencia tecnológica y control democrático"
+description: "En el primer Foro de la Comunidad Informática, en Exactas, presentamos una charla sobre soberanía informática, la nube, los pagos como infraestructura crítica y lo que nos enseñó la causa de la app Cuidar."
+date: 2026-11-28
+cover: ./foco-2026.jpg
+---
+
+El sábado 28 de noviembre participamos de la primera edición de [FOCO, el Foro de la Comunidad Informática](https://foco.informaticos.ar/), en el pabellón Cero + Infinito de la Facultad de Ciencias Exactas y Naturales de la UBA. El foro lo organizó la Asociación Gremial de Computación (AGC) junto a más de veinte comunidades, con un objetivo que compartimos: construir, entre las comunidades informáticas de todo el país, una agenda común para el desarrollo tecnológico argentino.
+
+En el Auditorio 1401 dimos la charla [**«Colonialismo digital: dependencia tecnológica y control democrático»**](https://foco.informaticos.ar/charlas/colonialismo-digital-dependencia-tecnologica-control-democratico/), a cargo de tres integrantes de ODIA: Tomás Pomar, Tomás Rausch y Sebastián Marchano, que además forma parte de la cooperativa [NUMIS](https://www.numis.ar/). La pregunta de partida fue simple de formular y difícil de responder: ¿quién controla las tecnologías de las que depende el Estado?
+
+![Panel de la charla con la diapositiva «¿Qué no es la soberanía informática?»](./foco-2026-que-no-es-soberania.jpg)
+
+## ¿Qué no es la soberanía informática?
+
+Arrancamos por lo que la soberanía *no* es. En la ciencia política no hay una definición única ni consensuada, y la tecnología complica todavía más el asunto. Lo ilustramos con una cita de Carl Schmitt: «La tecnología ha destruido la antigua relación entre el espacio y el derecho al abrir dimensiones que escapan a la vieja delimitación de la tierra firme».
+
+Tomamos como referencia la definición de Luca Belli, del proyecto CyberBRICS: la soberanía informática como la capacidad real de un país de desarrollar y regular tecnologías para ejercer autodeterminación y control sobre activos como datos, software y redes. Tampoco es una definición libre de cuestionamientos, pero tiene una virtud: pone el foco en capacidades concretas.
+
+Por eso insistimos en que no hablamos de autarquía, de proveernos a nosotros mismos de todo. Hablamos de poder tener control sobre lo que hacemos, de tomar decisiones y de poder sostenerlas. Eso exige relevar dependencias, respaldos y alternativas factibles, y medir si esas capacidades se pueden ejercer de verdad: un comercio tiene que poder comparar condiciones, una autoridad tiene que poder auditar y una comunidad necesita continuidad tolerante a fallas. Y eso tiene consecuencias muy concretas sobre los contratos en la nube.
+
+## La nube es la computadora de otro
+
+Cualquier empresa tecnológica hoy está yendo a la nube, y muchas terminan en la infraestructura estadounidense de Amazon Web Services. En pagos digitales, los dos actores más grandes del país también: Mercado Libre eligió AWS como su principal proveedor de infraestructura, y MODO tiene sus entornos productivos y de pruebas en AWS. Ahí se almacenan datos, se verifica identidad y se ejecutan procesos.
+
+Lo comparamos con una torre de Jenga que se apoya en una sola pieza. No decimos que nunca pueda fallar ni que todo tenga que funcionar perfecto; preguntamos si estamos midiendo las consecuencias de que algo pase.
+
+Ahí entra una idea que trabajamos con NUMIS: **los pagos son infraestructura**. Un productor necesita vender, un consumidor necesita transaccionar, y cualquier intermediario forma parte de una infraestructura crítica. Si pagar sostiene la vida en comunidad, ¿qué derechos y capacidades tenemos sobre esa infraestructura?
+
+![Diapositiva «NUMIS y GNU Taler» durante la charla](./foco-2026-numis-taler.jpg)
+
+Desde NUMIS se presentó el trabajo de la cooperativa, que investiga, forma, articula, implementa e integra pagos con software libre, y [GNU Taler](https://www.taler.net/es/), un protocolo abierto con una implementación de referencia bajo licencia libre, del que ya hablamos con Christian Grothoff en el encuentro sobre [el auge de la vigilancia financiera](/blog/2026/auge-vigilancia-financiera). Pero la conclusión no fue «usen Taler». El camino es **financiar capacidad local** que pueda operar, documentar, auditar y responder: comprar nuevas capacidades, no nuevas licencias.
+
+## Lo que nos enseñó la causa Cuidar
+
+Para mostrar que esto no es abstracto, contamos lo que pasó en nuestra causa por la [aplicación Cuidar](/casos/app-cuidar). Ganamos el borrado de los datos recolectados durante la pandemia, y el problema apareció en la ejecución de la sentencia.
+
+Primero, el Estado sostuvo que los datos estaban borrados porque una disposición así lo ordenaba, y acompañó una foto de funcionarios frente a una computadora apretando Enter. Respondimos que no alcanza con una realidad normativa: hay que mostrar una verdad fáctica, con la técnica de borrado utilizada y su certificación. La respuesta fue un documento firmado por un subsecretario que decía que se había ejecutado un `drop database` sobre la base relacional y un `destroy database` sobre DynamoDB, un comando que no existe. En la sala hubo risas.
+
+Lo grave vino después. DynamoDB es un servicio de AWS, y los datos de millones de personas, tomados sin su consentimiento e incluyendo datos de salud, estaban fuera del país. Tuvimos que presentarnos ante la Justicia con el manual de usuario de AWS en la mano. No hay forma de demostrar el borrado físico de esos datos: dependemos de la buena fe del proveedor. Perdimos la soberanía sobre esos datos.
+
+## Una comunidad que se organiza
+
+El auditorio estuvo lleno y las conversaciones siguieron después de la charla, con mucha gente interesada en el trabajo del observatorio. Nos fuimos con la sensación de haber marcado fuerte nuestra impronta en un espacio donde la comunidad informática discute qué país tecnológico quiere construir.
+
+![Certificado de agradecimiento de la Asociación Gremial de Computación a ODIA](./foco-2026-certificado-agc.jpg)
+
+La AGC nos entregó un certificado de agradecimiento «por su compromiso, su participación y su aporte a la construcción colectiva que hace posible el primer Foro de la Comunidad Informática». Agradecemos a la AGC, a las comunidades que hicieron posible FOCO y a NUMIS por acompañarnos en esta charla. Como dice el certificado: sigamos organizándonos como comunidad y escribiendo el proyecto tecnológico que nuestro país necesita.
