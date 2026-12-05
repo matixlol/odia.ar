@@ -2,8 +2,17 @@
 set -euo pipefail
 
 echo "==> Activating the repository-pinned pnpm version"
-time corepack enable
-time corepack install
+# Node 25+ no longer bundles corepack, so fall back to installing the
+# pinned pnpm from package.json's packageManager field with npm.
+if command -v corepack >/dev/null; then
+  time corepack enable
+  time corepack install
+else
+  pnpm_version="$(node -p 'require("./package.json").packageManager.split("@")[1].split("+")[0]')"
+  if [[ "$(pnpm --version 2>/dev/null || true)" != "$pnpm_version" ]]; then
+    time npm install --global --force "pnpm@$pnpm_version"
+  fi
+fi
 
 echo "==> Installing dependencies from pnpm-lock.yaml"
 time pnpm install --frozen-lockfile
